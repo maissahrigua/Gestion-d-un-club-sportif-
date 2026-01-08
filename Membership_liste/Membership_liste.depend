@@ -1,0 +1,31 @@
+# depslib dependency file v1.0
+1765467685 source:c:\users\asus\onedrive\documents\programmation c\membership_liste\members_list.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"membre.h"
+
+1765467666 c:\users\asus\onedrive\documents\programmation c\membership_liste\membre.h
+	<stdbool.h>
+
+1765467774 source:c:\users\asus\onedrive\documents\programmation c\membership_liste\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"membre.h"
+
+1765467774 source:c:\users\asus\onedrive\documents\s1 ing3\programmation c\membership_liste\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"membre.h"
+
+1765467666 c:\users\asus\onedrive\documents\s1 ing3\programmation c\membership_liste\membre.h
+	<stdbool.h>
+
+1765467685 source:c:\users\asus\onedrive\documents\s1 ing3\programmation c\membership_liste\members_list.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"membre.h"
+
